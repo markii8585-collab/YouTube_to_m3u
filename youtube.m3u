@@ -11,32 +11,29 @@
 #########################################################################
 
 
-
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", TVBS News
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", TVBS NEWS
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", Taiwan TTV News
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 東森新聞 CH51
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", SET Live News
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 三立新聞 LIVE
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", Taiwan CTV News
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 民視新聞網 FTV
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", Taiwan Formosa Live News
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 台視新聞 TTV
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", Taiwan EBC
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 華視新聞 CH52
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", Taiwan EBC Financial
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 鏡新聞 mnews
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-#EXTINF:-1 group-title="Taiwan News" tvg-logo="" tvg-id="", CTITV Taiwan News
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 公視新聞網 PTS
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
 
-
-
-#EXTINF:-1 group-title="Spiritual" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Aastha.png" tvg-id="", Aastha TV
+#EXTINF:-1 group-title="台灣新聞" tvg-logo="" tvg-id="", 寰宇新聞頻道
 https://raw.githubusercontent.com/benmoose39/YouTube_to_m3u/main/assets/moose_na.m3u
